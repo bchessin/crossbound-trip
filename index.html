@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.apple-cloudkit.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Follow my trip on Crossbound</title>
+<meta name="description" content="See the way I’m going and when I’ll get there, as it happens.">
+<!-- What Messages and other apps show for the link. The trip itself is after the “#”, which they never send, so this is the same for every trip. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crossbound">
+<meta property="og:title" content="Follow my trip on Crossbound">
+<meta property="og:description" content="See the way I’m going and when I’ll get there, as it happens.">
+<meta property="og:image" content="https://bchessin.github.io/crossbound-trip/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="icon.png" alt="" width="40" height="40"><span>Crossbound</span></header>
+<main id="trip" aria-live="polite"><p class="quiet">Loading the trip…</p></main>
+<noscript><p>This page needs JavaScript to open the trip.</p></noscript>
+<footer>
+<p id="get" hidden><a class="button" id="store" rel="noopener">Get Crossbound</a></p>
+<p class="quiet">Crossbound is a live map of trains, buses and ferries in New York and New Jersey. The trip is locked with a key that is only in this link. <a href="https://crossbound.simplykiwi.workers.dev/privacy" rel="noopener">Privacy</a></p>
+</footer>
+<script type="module" src="page.js"></script>
+</body>
+</html>
